@@ -20,3 +20,6 @@ Nosso Projeto visa ser um ponte entre comprador e as agências de viagens, logo 
 -Agência de viagens: realiza a compra e transporta o Comprador.
 
 4) Identificando as informações de entrada e saída de cada atividade de negócio
+
+![d04368dc060e989b00e59d35c3068a74](https://user-images.githubusercontent.com/78767338/187046464-b17a78fa-afd0-4b27-8556-51656e0ebe8e.jpg)
+
