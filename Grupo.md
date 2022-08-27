@@ -1,4 +1,4 @@
-Gabriel Montes \n
-João Pedro Gama \n
-Matheus Bitencourt \n
-Ricardo Bertolucci
+[^1]: Gabriel Montes 
+[^2]: João Pedro Gama 
+[^3]: Matheus Bitencourt 
+[^4]: Ricardo Bertolucci
