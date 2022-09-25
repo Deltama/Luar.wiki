@@ -6,11 +6,11 @@
 
 2) Definindo as fronteiras do negócio a ser modelado.
 
-    ---> Comprador -> entra no software para comprar
+            ---> Comprador -> entra no software para comprar
 
-    ---> Luar (software) -> recebe informação da agência para oferecer ao comprador
+            ---> Luar (software) -> recebe informação da agência para oferecer ao comprador
 
-    ---> Agência de viagens -> da informação ao Luar e finaliza a reserva feita através do mesmo
+            ---> Agência de viagens -> da informação ao Luar e finaliza a reserva feita através do mesmo
 
 3) Listando as atividades de negócio
 
