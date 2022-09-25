@@ -1,8 +1,7 @@
 
 1) Analisando o cenário de negócio do tema de projeto escolhido pelo grupo
 
-            Como projeto temos uma plataforma terceira que liga o comprador a agencia de viagens, seguindo um modelo já existente como 123milhas e 
-            decolar.com, porém em um ambiente ficcional proposto pelo grupo.
+Como projeto temos uma plataforma terceira que liga o comprador a agencia de viagens, seguindo um modelo já existente como 123milhas e decolar.com, porém em um ambiente ficcional proposto pelo grupo.
 
 2) Definindo as fronteiras do negócio a ser modelado.
 
