@@ -21,6 +21,4 @@ Nosso Projeto visa ser um ponte entre comprador e as agências de viagens, logo 
 
 4) Identificando as informações de entrada e saída de cada atividade de negócio
 
-![image](https://user-images.githubusercontent.com/78767338/191089170-b6443211-c72b-4f27-85d9-2fe09555b6f9.png)
-
-
+![unknown](https://user-images.githubusercontent.com/84397527/192169285-3c58a50a-12f4-4b20-b6fe-4b40842581e7.png)
