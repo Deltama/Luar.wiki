@@ -7,7 +7,7 @@ Dicionário de Dados
 Ator| Descrição
 ---| ---
 LUAR| Empresa Dona do Sistema (LUAR)
-Linhas Aéreas| Entidade PJ e que não visa lucro.
+Linhas Aéreas| Entidade PJ com interesse de vender seu Produto (Venda de Passagens Aéreas)
 Cliente| Entidade PF com interesse em adquirir passagens e hotéis no sistema.
 
 Casos de Uso| Descrição
