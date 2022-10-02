@@ -13,4 +13,12 @@ Ações do Ator|Ações do sistema
 4° - O cliente informa o recebimento ou o não recebimento dos dados emitidos pelas vias aéreas.|5° - O sistema exibe a informação do cliente.
 ⠀|6° - Notifica o recebimento do cliente e emite a nota e encerra o contato.
 
+Fluxo Alternativo - Passo 4 do fluxo principal
+Ações do Ator|Ações do sistema
+---| ---
+1° - O cliente não confirma o recebimento dos dados. |2° - O sistema informa a escolha do cliente. 
+⠀|3° - Envia a escolha do cliente para as linhas aéreas, notificando o não recebimento do mesmo.
+⠀|4° - O sistema notifica as linhas aéreas de que o cliente não recebeu os dados e encerra.
+
+
 
