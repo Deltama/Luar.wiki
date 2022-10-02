@@ -14,7 +14,7 @@ Casos de Uso| Descrição
 ---| ---
 Solicita Reserva| 
 Enviar Preços e Horários|
-Solititar Preços e Horários|
+Solicitar Preços e Horários|
 Aprovar Preços e Horários|
 
 
