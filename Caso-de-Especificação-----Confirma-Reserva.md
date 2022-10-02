@@ -1,10 +1,29 @@
-Ator| Descrição
+Caso de Especificação - Confirma Reserva
+---------
+Feito Por:
+
+         ---> Ricardo Bertolucci Zampolo Cruz - TIA:32155247
+
+
+Visão Voluntária 
+----
+ 
+Identificador| Caso de Uso
 ---| ---
-LUAR| Empresa Dona do Sistema (LUAR)
-Linhas Aéreas| Entidade PJ com interesse de vender seu Produto (Venda de Passagens Aéreas)
-Cliente| Entidade PF com interesse em adquirir passagens e hotéis no sistema.
+Nome| Confirma Reserva
+Atores| Cliente, LUAR
+Sumário| O sistema recebe a efetuação do pagamento e emite o comprovante da compra e o código da passagem
+Pré-condições| Efetuação da compra 
+Pós-condição | Comprovante da compra, Notificação ao cliente
+Pontos de Inclusão| Não há
+Pontos de Exclusão| Não há
+
+
 
 Fluxo Principal
+---------------
+
+
 
 Ações do Ator|Ações do sistema
 ---| ---
@@ -13,7 +32,10 @@ Ações do Ator|Ações do sistema
 4° - O cliente informa o recebimento ou o não recebimento dos dados emitidos pelas vias aéreas.|5° - O sistema exibe a informação do cliente.
 ⠀|6° - Notifica o recebimento do cliente e emite a nota e encerra o contato.
 
-Fluxo Alternativo - Passo 4 do fluxo principal
+Fluxo Alternativo
+-----------------
+Passo 4 do fluxo principal
+
 Ações do Ator|Ações do sistema
 ---| ---
 1° - O cliente não confirma o recebimento dos dados. |2° - O sistema informa a escolha do cliente. 
