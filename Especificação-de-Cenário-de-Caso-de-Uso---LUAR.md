@@ -14,7 +14,7 @@ João Pedro Gama:
 * [Solicita Reserva](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o----Solicita-Reserva)
 * [Solicita Preços e Horários](https://github.com/Deltama/Luar/wiki/Caso-de-especifica%C3%A7%C3%A3o---Solicita-Pre%C3%A7os-e-Hor%C3%A1rios)
 
-Mateus Bittencourt:
+Mateus Bitencourt:
 
 * [Aprovar Preços e Horários](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o----Aprovar-Pre%C3%A7os-e-Hor%C3%A1rios)
 * [Efetua a Compra](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o----Efetua-a-Compra)
