@@ -1,3 +1,5 @@
+
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Projeto LUAR - 04N - 2022
 -------------------------
@@ -12,30 +14,34 @@ Cliente| Entidade PF com interesse em adquirir passagens e hotéis no sistema.
 
 Casos de Uso| Descrição
 ---| ---
-Solicita Reserva| 
-Enviar Preços e Horários|
-Solicitar Preços e Horários|
-Aprovar Preços e Horários|
+Solicita Reserva| A empresa Luar solicita os serviços da linha Aérea
+Enviar Preços e Horários| A linha aérea devolve á empresa as informações pedidas
+Solicitar Preços e Horários| O cliente solicitou ao Luar os Preços
+Aprovar Preços e Horários| Luar recebe a confirmação das linhas Aéreas
+Efetua a compra| Após o recebimento do serviço, o cliente compra ele
+Confirmação da Reserva| O site devolve ao cliente o código de confirmação de compra
 
 
 Diagramas de Caso de Uso - Solicitação de Preços
 --------------------------------------------------
 Lista de Processos para cada Ator:
 
-* Cliente:
-* LUAR:
+* Cliente: Solicita Preços e Horários
+* LUAR: Solicita Reserva e Aprova Preços e Horários
+* Linhas Aéreas: Envia Preços e Horários
 
-![9d24cc3a-6b75-4f1d-bd11-08a78f60ee60](https://user-images.githubusercontent.com/84397527/193460188-b2183130-6df8-462e-9c8e-24052bc16b2e.png)
+![CASO1](https://user-images.githubusercontent.com/84397527/193463181-294ace04-49c5-418b-b3e0-2f341a7f16be.PNG)
+
 
 
 Diagramas de Caso de Uso - Solicitação de Preços
 --------------------------------------------------
 Lista de Processos para cada Ator:
 
-* LUAR:
-* Linhas Aéreas:
+* LUAR: Confirma Reserva
+* Cliente: Efetua a compra
 
-![90c069cb-948b-4c24-b5f5-f6677276f0d3](https://user-images.githubusercontent.com/84397527/193460322-53ab1802-6ab9-4e96-ae5c-d22917a815d4.png)
+![CASO2](https://user-images.githubusercontent.com/84397527/193462999-78fc8450-d3dd-42d4-a5dc-a92042c882ee.PNG)
 
 
 
