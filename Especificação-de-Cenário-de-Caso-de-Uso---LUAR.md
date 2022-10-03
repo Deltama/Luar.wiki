@@ -5,6 +5,11 @@ Regras de Casos de Uso
 
 Número| Regra do Negócio
 ---|---
+RN1|
+RN2|
+RN3|
+RN4|
+
 
 Links para cada Especificação de Cenário de Caso de Uso
 
