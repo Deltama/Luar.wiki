@@ -761,7 +761,7 @@ table.MsoTableGrid
 	mso-bidi-theme-font:minor-bidi;
 	mso-fareast-language:EN-US;}
 
-</style>
+
 <![endif]-->
 </head>
 
