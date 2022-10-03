@@ -766,7 +766,7 @@ table.MsoTableGrid
 
 <body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
-
+VISÃO VOLUNTÁRIA
 
 
 Identificador | Caso de Uso
@@ -788,7 +788,7 @@ Pontos de Exclusão | Não há
 
 
 
-
+FLUXO PRINCIPAL
 ------------
 
 Ações do Ator | Ações do sistema
