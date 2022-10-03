@@ -7,8 +7,11 @@ Identificador| Caso de Uso
 Nome| Solicitar Preços e Horários
 Atores| Ator1 - Cliente; Ator2- Linhas Aéreas
 Descrição do Caso de Uso| Solicitação do produto oferecido da empresa LUAR
-Pré-Condições|⠀
+Pré-Condições|Não Há 
 Pós-Condições| Informação dos dados
+Pontos de Inclusão | Solicita Reserva
+Pontos de Exclusão | Não Há 
+
 
 Fluxo Principal
 
