@@ -9,3 +9,5 @@ Projeto LUAR - 04N
 
 --> [Prototipação](https://github.com/Deltama/Luar/wiki/Prot%C3%B3tipos-de-Telas-do-Sistema---LUAR---04N)
 
+--> [Diagrama de Classe de Domínio](https://github.com/Deltama/Luar/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio---LUAR) 
+
