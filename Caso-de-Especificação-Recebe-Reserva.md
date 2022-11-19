@@ -1,9 +1,5 @@
 Caso de Especificação - Recebe Reserva
 ---------
-Feito Por:
-
-         ---> João Pedro de Souza Cardoso Gama - TIA:32155247
-
 
 Visão Voluntária 
 ----
@@ -25,5 +21,5 @@ Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
-1- O ator LUAR pega as informações passadas pelo o cliente(visto no Caso de Uso - Solicitação de Preços e Horários)|⠀ 
-⠀ |2- O sistema armazena no banco de dados as informações obtidas
+1º - O ator LUAR pega as informações passadas pelo o cliente(visto no Caso de Uso - Solicitação de Preços e Horários)|⠀ 
+⠀ |2º - O sistema armazena no banco de dados as informações obtidas
