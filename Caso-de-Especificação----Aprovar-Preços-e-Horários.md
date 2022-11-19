@@ -1,4 +1,4 @@
-Caso de Especificação -  
+Caso de Especificação - Aprovar Preços e Horários
 ---------
 Feito Por:
 
