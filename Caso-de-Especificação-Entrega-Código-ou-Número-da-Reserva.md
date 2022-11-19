@@ -1,9 +1,5 @@
 Caso de Especificação - Status de Aprovação de Preços e Horários
 ---------
-Feito Por:
-
-         ---> 
-
 
 Visão 
 ----
