@@ -11,8 +11,8 @@ Visão Voluntária
 Identificador| Caso de Uso
 ---| ---
 Nome| Recebe Reserva
-Atores| Linhas Aéreas, LUAR 
-Sumário| O LUAR recebe as informações do cliente referentes a compra e envia para as linhas Aéreas
+Atores| Cliente, LUAR 
+Sumário| O LUAR recebe as informações do cliente referentes a compra.
 Pré-condições| Foi armazenada as informações solicitadas pelo cliente(Preço/Horário)
 Pós-condição | Informação apresentada pelo cliente foi armazenada e está em estado de aprovação
 Pontos de Inclusão| Solicitação de Preços e Horários
