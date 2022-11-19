@@ -2,11 +2,6 @@
 Caso de Especificação - Aprova Compra
 --------
 
-Feito Por:
-
-         ---> 
-
-
 Visão Voluntária 
 ----
  
