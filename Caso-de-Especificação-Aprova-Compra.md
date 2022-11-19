@@ -1,4 +1,4 @@
-Caso de Especificação - Enviar Preços e Horários
+Caso de Especificação - Aprova Compra
 ---------
      ---> 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
