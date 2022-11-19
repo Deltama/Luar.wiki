@@ -1,9 +1,5 @@
 Caso de Especificação - Envia Informações Solicitadas
 ---------
-Feito Por:
-
-         ---> João Pedro de Souza Cardoso Gama - TIA:32155247
-
 
 Visão Voluntária 
 ----
