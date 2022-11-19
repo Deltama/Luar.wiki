@@ -1,9 +1,5 @@
 Caso de Especificação - Recebe Confirmação
 ---------
-Feito Por:
-
-         ---> 
-
 
 Visão 
 ----
