@@ -1,4 +1,4 @@
-Caso de Especificação - Efetuar Compra
+Caso de Especificação - Pede Confirmação
 ---------
 Feito Por:
 
