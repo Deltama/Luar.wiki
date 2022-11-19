@@ -1,4 +1,4 @@
-Caso de Especificação - Confirma Reserva
+Caso de Especificação - Envia Confirmação
 ---------
 Feito Por:
 
