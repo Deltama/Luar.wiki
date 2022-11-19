@@ -9,14 +9,14 @@ Visão
 ----
  
 Identificador| Caso de Uso
----| ---
-a|a 
-a|a 
-a|a 
-a|a 
-a|a 
-a|a 
-
+----|---
+Nome| Solicitar Preços e Horários
+Atores| Cliente, LUAR
+Descrição do Caso de Uso| Solicitação do produto oferecido da empresa LUAR
+Pré-Condições|Não Há 
+Pós-Condições| Informação dos dados
+Pontos de Inclusão | Solicita Reserva
+Pontos de Exclusão | Não Há 
 
 Fluxo Principal
 ----
