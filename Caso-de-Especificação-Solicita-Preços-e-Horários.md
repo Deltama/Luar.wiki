@@ -22,6 +22,6 @@ Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 ----|---
-1 - O cliente entra na aba pesquisa| 2-  O sistema apresenta o site seus preços 
-⠀ |3- O sistema espera a solicitação do cliente
-4- O cliente solicita o horário e o preço de sua preferência | 
+1º - O cliente entra na aba pesquisa| 2º-  O sistema apresenta o site seus preços 
+⠀ |3º- O sistema espera a solicitação do cliente
+4º- O cliente solicita o horário e o preço de sua preferência | 
