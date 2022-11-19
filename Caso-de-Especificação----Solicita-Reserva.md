@@ -1,4 +1,4 @@
-Caso de Especificação - Solicita Reserva
+Caso de Especificação - Recebe Reserva
 ---------
 Feito Por:
 
@@ -10,11 +10,11 @@ Visão Voluntária
  
 Identificador| Caso de Uso
 ---| ---
-Nome| Solicita Reserva
+Nome| Recebe Reserva
 Atores| Linhas Aéreas, LUAR e Cliente
-Sumário| O sistema recebe a efetuação do pagamento e emite o comprovante da compra e o código da passagem
-Pré-condições| Efetuação da compra 
-Pós-condição | Comprovante da compra, Notificação ao cliente
+Sumário| O LUAR recebe as informações do cliente referentes a compra e envia para as linhas Aéreas
+Pré-condições| Foi armazenada as informações solicitadas pelo cliente(Preço/Horário)
+Pós-condição | Informação apresentada pelo cliente foi armazenada e está em estado de aprovação
 Pontos de Inclusão| Solicitação de Preços e Horários
 Pontos de Exclusão| Não há
 
