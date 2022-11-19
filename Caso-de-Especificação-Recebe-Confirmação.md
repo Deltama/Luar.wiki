@@ -9,13 +9,14 @@ Visão
 ----
  
 Identificador| Caso de Uso
----| ---
-a|a 
-a|a 
-a|a 
-a|a 
-a|a 
-a|a 
+----|---
+Nome| Recebe Confirmação
+Atores| Cliente, LUAR
+Descrição do Caso de Uso| Solicitação do produto oferecido da empresa LUAR
+Pré-Condições| O comprador recebe a Confirmação
+Pós-Condições| Não Há 
+Pontos de Inclusão | Não Há 
+Pontos de Exclusão | Não Há 
 
 
 Fluxo Principal
@@ -24,22 +25,6 @@ Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
-a|a
-a|a
-a|a
-a|a
-
-
-Fluxo Alternativo
-----
-
-Opção 3 e 4 - Caso não há a possibilidade de compra 
-
-Ações do Ator | Ações do Sistema
--- | --
-a|a
-a|a
-a|a
-a|a
-a|a
-a|a 
+ㅤ|1º - O sistema LUAR notifica o comprador com a passagem conforme as preferências do comprador
+2º - O comprador recebe a notificação do LUAR com sua passagem |ㅤ
+3º - Consumidor usufrui da sua compra|ㅤ
