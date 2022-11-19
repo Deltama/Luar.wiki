@@ -11,7 +11,7 @@ João Pedro Gama:
 
 Mateus Bitencourt:
 
-* [envia informações solicitadas](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o----Aprovar-Pre%C3%A7os-e-Hor%C3%A1rios)
+* [envia informações solicitadas](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Envia-Informa%C3%A7%C3%B5es-Solicitadas)
 * [pede confirmação](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o----Efetua-a-Compra)
 
 
