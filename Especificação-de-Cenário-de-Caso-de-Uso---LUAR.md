@@ -22,5 +22,5 @@ Ricardo Zampolo:
 
 Gabriel Montes:
 
-*[recebe confirmação]https://github.com/Deltama/Luar/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---recebe-confirma%C3%A7%C3%A3o
+*[recebe confirmação](https://github.com/Deltama/Luar/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---recebe-confirma%C3%A7%C3%A3o)
 *[entrega código ou número da reserva]
