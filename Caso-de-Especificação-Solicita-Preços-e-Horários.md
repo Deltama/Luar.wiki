@@ -1,6 +1,9 @@
 Caso de Especificação - Solicita Preços e Horários
 ----
 
+Visão Voluntária 
+----
+
 Identificador| Caso de Uso
 ----|---
 Nome| Solicitar Preços e Horários
@@ -13,7 +16,7 @@ Pontos de Exclusão | Não Há
 
 
 Fluxo Principal
-
+---
 
 Ações do Ator | Ações do Sistema
 ----|---
