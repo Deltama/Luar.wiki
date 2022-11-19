@@ -19,7 +19,7 @@ Nosso Projeto visa ser um ponte entre comprador e as agências de viagens, logo 
 
             ---> Luar: pesquisa horários e preços e entra em contato com a agência para reservar o solicitado pelo Comprador
 
-            ---> Agência de viagens: realiza a compra e transporta o Comprador.
+            ---> Agência de viagens: confirma a compra e transporta o comprador.
 
 4) Identificando as informações de entrada e saída de cada atividade de negócio
 
