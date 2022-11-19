@@ -10,12 +10,12 @@ Visão
  
 Identificador| Caso de Uso
 ---| ---
-| 
-| 
-| 
-| 
-| 
-| 
+a|a 
+a|a 
+a|a 
+a|a 
+a|a 
+a|a 
 
 
 Fluxo Principal
@@ -24,10 +24,10 @@ Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
-|
-|
-|
-|
+a|a
+a|a
+a|a
+a|a
 
 
 Fluxo Alternativo
