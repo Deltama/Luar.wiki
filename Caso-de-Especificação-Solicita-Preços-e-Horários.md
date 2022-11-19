@@ -1,4 +1,4 @@
-Caso de especificação - Solicita Preços e Horários
+Caso de Especificação - Solicita Preços e Horários
 ----
 Feito Por:
 
