@@ -9,7 +9,7 @@ Feito Por:
 Identificador| Caso de Uso
 ----|---
 Nome| Solicitar Preços e Horários
-Atores| Ator1 - Cliente; Ator2- Linhas Aéreas
+Atores| Cliente, LUAR
 Descrição do Caso de Uso| Solicitação do produto oferecido da empresa LUAR
 Pré-Condições|Não Há 
 Pós-Condições| Informação dos dados
@@ -22,8 +22,7 @@ Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 ----|---
-1 - O ator entra na aba pesquisa| 2-  O sistema apresenta o site seus preços 
-⠀ |3- O sistema espera a solicitação do ator
-4- O ator informa o horário e o preço do dia solicitado  | 
-⠀|5- O sistema armazena todos os dados solicitados para aprovação 
-⠀|6- O sistema envia os dados para o Ator2
+1 - O cliente entra na aba pesquisa| 2-  O sistema apresenta o site seus preços 
+⠀ |3- O sistema espera a solicitação do cliente
+4- O cliente solicita o horário e o preço de sua preferência | 
+⠀|5- O sistema armazena todos os dados solicitados para aprovação
