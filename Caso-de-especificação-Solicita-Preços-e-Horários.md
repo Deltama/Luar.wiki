@@ -1,4 +1,4 @@
-Caso Solicitar Registro
+Caso de especificação - Solicita Preços e Horários
 ----
 Feito Por:
 
