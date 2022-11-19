@@ -1,4 +1,4 @@
-Caso de Especificação - Recebe Reserva
+Caso de Especificação - Envia Informações Solicitadas
 ---------
 Feito Por:
 
@@ -10,7 +10,7 @@ Visão Voluntária
  
 Identificador| Caso de Uso
 ---| ---
-Nome| Recebe Reserva
+Nome| Envia Informações Solicitadas
 Atores| Linhas Aéreas, LUAR 
 Sumário| O LUAR recebe as informações do cliente referentes a compra e envia para as linhas Aéreas
 Pré-condições| Foi armazenada as informações solicitadas pelo cliente(Preço/Horário)
