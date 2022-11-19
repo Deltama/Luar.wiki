@@ -34,7 +34,7 @@ Opção 2 - Caso não há a possibilidade de compra
 
 Ações do Ator | Ações do Sistema
 -- | --
-1º - A notificação afirma que não há disponibilidade de reserva conforme as preferencias do cliente |  
+1º - O cliente recebe a notificação que não há passagem disponível para suas preferencias|  
 ⠀ | 2- O sistema LUAR recolhe o resultado e informa o cliente
 3- O cliente vê a noticia e decidirá se irá fazer ou não outra solicitação |  
 ⠀ | 4 - O sistema espera 24 horas para a decisão do cliente
