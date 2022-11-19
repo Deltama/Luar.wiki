@@ -15,33 +15,44 @@ Cliente| Entidade PF com interesse em adquirir passagens e hotéis no sistema.
 Casos de Uso| Descrição
 ---| ---
 Solicitar Preços e Horários| O cliente solicitou ao Luar os Preços
-Enviar Preços e Horários| A linha aérea devolve a empresa as informações pedidas
-Aprovar Preços e Horários| Luar recebe a confirmação das linhas Aéreas
-Solicita Reserva| A empresa Luar solicita os serviços da linha Aérea
-Confirmação da Reserva| O site devolve ao cliente o código de confirmação de compra
-Efetua a compra| Após o recebimento do serviço, o cliente compra ele
+Recebe Reserva| O LUAR recebe as informações do cliente referentes a compra e envia para as linhas Aéreas
+Envia Informações Solicitadas| A linha Aérea retorna as informações anteriormente solicitadas 
+Pede Confirmação| O cliente após selecionar as informações de sua preferência, ele solicita a confirmação de compra
+Aprova Compra| As linhas após confirmar o pagamento, ele reserva e envia as informações do serviço solicitado
+Entrega Código ou Número da Reserva| O LUAR recebe das linhas Aéreas as informações da aprovação
+Recebe Confirmação| O LUAR retorna para ao comprador o Código ou Número da Reserva da compra efetivada
 
-
-Diagramas de Caso de Uso - Solicitação de Preços
+Diagramas de Caso de Uso - 
 --------------------------------------------------
 Lista de Processos para cada Ator:
 
-* Cliente: Solicita Preços e Horários
-* LUAR: Solicita Reserva e Aprova Preços e Horários
-* Linhas Aéreas: Envia Preços e Horários
+* Cliente: 
+* LUAR: 
+* Linhas Aéreas: 
 
-![CASO1](https://user-images.githubusercontent.com/84397527/193463181-294ace04-49c5-418b-b3e0-2f341a7f16be.PNG)
+![CASO1](https://user-images.githubusercontent.com/84397527/202864514-e1be0bb6-1e23-40a8-81a8-f1b01c36e230.png)
 
 
 
-Diagramas de Caso de Uso - Solicitação de Preços
+Diagramas de Caso de Uso - 
 --------------------------------------------------
 Lista de Processos para cada Ator:
 
-* LUAR: Confirma Reserva
-* Cliente: Efetua a compra
+* Cliente: 
+* LUAR: 
+* Linhas Aéreas: 
 
-![CASO2](https://user-images.githubusercontent.com/84397527/193462999-78fc8450-d3dd-42d4-a5dc-a92042c882ee.PNG)
+![CASO2](https://user-images.githubusercontent.com/84397527/202864464-e2e1cba3-da0a-4fa8-81c2-05b73db0f678.png)
+
+
+Diagramas de Caso de Uso - 
+--------------------------------------------------
+Lista de Processos para cada Ator:
+
+* LUAR: 
+* Cliente: 
+
+![CASO3](https://user-images.githubusercontent.com/84397527/202864433-193b5773-f756-48d3-9980-5f14dc0b833a.png)
 
 
 
