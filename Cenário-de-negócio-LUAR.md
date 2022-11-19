@@ -17,7 +17,7 @@ Nosso Projeto visa ser um ponte entre comprador e as agências de viagens, logo 
    
             ---> Comprador: pesquisa no nosso software e faz reserva 
 
-            ---> Luar: pesquisa horários e preços e entra em contato com a agência para reservar o solicitado pelo Comprador
+            ---> Luar: pesquisa horários e preços e entra em contato com a agência para reservar o solicitado pelo comprador
 
             ---> Agência de viagens: confirma a compra e transporta o comprador.
 
