@@ -1,4 +1,4 @@
-Caso de Especificação - Envia Informações Solicitadas
+Caso de Especificação - Aprova Compra
 ---------
 Feito Por:
 
