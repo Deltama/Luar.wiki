@@ -37,9 +37,9 @@ Opção 3 e 4 - Caso não há a possibilidade de compra
 
 Ações do Ator | Ações do Sistema
 -- | --
-|
-| 
-|
-| 
-| 
-| 
+a|a
+a|a
+a|a
+a|a
+a|a
+a|a 
