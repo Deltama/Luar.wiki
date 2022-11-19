@@ -1,4 +1,4 @@
-Caso de Especificação - Entrega Código ou Número da Reserva
+Caso de Especificação - Status de Aprovação de Preços e Horários
 ---------
 Feito Por:
 
@@ -10,12 +10,12 @@ Visão
  
 Identificador| Caso de Uso
 ----|---
-Nome| Solicitar Preços e Horários
+Nome| Status de Aprovação de Preços e Horários
 Atores| Cliente, LUAR
 Descrição do Caso de Uso| Solicitação do produto oferecido da empresa LUAR
-Pré-Condições|Não Há 
-Pós-Condições| Informação dos dados
-Pontos de Inclusão | Solicita Reserva
+Pré-Condições|Comprovante do status de serviço , notifica ao LUAR
+Pós-Condições| O comprador recebe a Confirmação
+Pontos de Inclusão | Não Há 
 Pontos de Exclusão | Não Há 
 
 Fluxo Principal
@@ -24,22 +24,15 @@ Fluxo Principal
 
 Ações do Ator | Ações do Sistema
 -- | --
-a|a
-a|a
-a|a
-a|a
-
+ㅤ| 1º - O LUAR acessa seu Banco de dados e notifica o Cliente sobre o Status da sua reserva
+2º - Cliente recebe a notificação da sua reserva|ㅤ
 
 Fluxo Alternativo
 ----
 
-Opção 3 e 4 - Caso não há a possibilidade de compra 
+Opção 2 - Caso não há a possibilidade de compra 
 
 Ações do Ator | Ações do Sistema
 -- | --
-a|a
-a|a
-a|a
-a|a
-a|a
-a|a 
+1º - A notificação afirma que não há disponibilidade de reserva conforme as preferencias do cliente| ㅤ
+ㅤ| 2º - O Sistema reebolsa o cliente
