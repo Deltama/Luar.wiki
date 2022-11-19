@@ -17,7 +17,7 @@ Mateus Bitencourt:
 
 Ricardo Zampolo:
 
-* [envia confirmação](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-----Confirma-Reserva)
+* [envia confirmação](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Envia-Confirma%C3%A7%C3%A3o)
 * [aprova compra](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o----Enviar-Pre%C3%A7os-e-Hor%C3%A1rios)
 
 Gabriel Montes:
