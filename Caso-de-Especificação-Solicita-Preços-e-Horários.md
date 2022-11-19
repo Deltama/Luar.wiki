@@ -1,10 +1,5 @@
 Caso de Especificação - Solicita Preços e Horários
 ----
-Feito Por:
-
-         ---> João Pedro de Souza Cardoso Gama - TIA:32155247
-
-
 
 Identificador| Caso de Uso
 ----|---
