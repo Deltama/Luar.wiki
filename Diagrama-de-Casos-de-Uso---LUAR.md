@@ -14,12 +14,12 @@ Cliente| Entidade PF com interesse em adquirir passagens e hotéis no sistema.
 
 Casos de Uso| Descrição
 ---| ---
-Solicita Reserva| A empresa Luar solicita os serviços da linha Aérea
-Enviar Preços e Horários| A linha aérea devolve a empresa as informações pedidas
 Solicitar Preços e Horários| O cliente solicitou ao Luar os Preços
+Enviar Preços e Horários| A linha aérea devolve a empresa as informações pedidas
 Aprovar Preços e Horários| Luar recebe a confirmação das linhas Aéreas
-Efetua a compra| Após o recebimento do serviço, o cliente compra ele
+Solicita Reserva| A empresa Luar solicita os serviços da linha Aérea
 Confirmação da Reserva| O site devolve ao cliente o código de confirmação de compra
+Efetua a compra| Após o recebimento do serviço, o cliente compra ele
 
 
 Diagramas de Caso de Uso - Solicitação de Preços
