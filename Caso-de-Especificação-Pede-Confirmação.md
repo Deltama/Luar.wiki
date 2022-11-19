@@ -1,9 +1,5 @@
 Caso de Especificação - Pede Confirmação
 ---------
-Feito Por:
-
-         ---> Ricardo Zampolo Bertolucci Cruz - TIA:32155247
-
 
 Visão Voluntária 
 ----
