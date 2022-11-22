@@ -11,4 +11,4 @@ Projeto LUAR - 04N
 
 --> [Diagrama de Classe de Domínio](https://github.com/Deltama/Luar/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio---LUAR) 
 
---> [Diagrama de sequência]
+--> [Diagrama de sequência](https://github.com/Deltama/Luar/wiki/Diagrama-de-sequ%C3%AAncia)
