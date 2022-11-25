@@ -1,4 +1,4 @@
-Caso de Uso - Solicita Preços e horários 
+Caso de Uso = Solicitar Preços e Horários
 ----
 Feito Por:
 
