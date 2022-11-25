@@ -17,11 +17,11 @@ Casos de Uso| Descrição
 Solicitar Preços| O cliente solicitou ao Luar os Preços com base nos Horários, Local de Partida e de Destino informados
 Recebe Reserva| O LUAR recebe as informações do cliente referentes a compra e envia para as linhas Aéreas
 Envia Informações Solicitadas| A linha Aérea retorna as informações anteriormente solicitadas 
-Pede Confirmação| O cliente após selecionar as informações de sua preferência, ele solicita a confirmação de compra
-Envia Confirmação| O LUAR recebe a solicitação do cliente e retorna as linhas Aéreas
-Aprova Compra| As linhas após confirmar o pagamento, ele reserva e envia as informações do serviço solicitado
-Entrega Código ou Número da Reserva| O LUAR recebe das linhas Aéreas as informações da aprovação
-Recebe Confirmação| O LUAR retorna para ao comprador o Código ou Número da Reserva da compra efetivada
+Efetua Compra| O cliente após selecionar as informações de sua preferência, ele solicita a confirmação de compra
+Envia Reserva| O LUAR envia as informações da reserva para as linhas aéreas
+Aprova Compra| As linhas aéreas, após confirmar o pagamento reserva e gera um código de passagem
+Entrega Código ou Número da Reserva| Recebe o código de passagem que o cliente necessita para realizar a viagem
+Recebe Confirmação| O LUAR entrega o código e número da passagem efetivada
 
 Diagramas de Caso de Uso - Pesquisa 
 --------------------------------------------------
