@@ -8,8 +8,7 @@ João Pedro Gama:
 
 Mateus Bitencourt:
 
-* [Envia Informações Solicitadas]
-(https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Envia-Informa%C3%A7%C3%B5es-Solicitadas)
+* [Envia Informações Solicitadas](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Envia-Informa%C3%A7%C3%B5es-Solicitadas)
 * [Efetua Compra](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Pede-Confirma%C3%A7%C3%A3o)
 
 Ricardo Zampolo:
