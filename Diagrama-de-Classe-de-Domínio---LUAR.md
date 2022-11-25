@@ -17,8 +17,14 @@ Dicionário de Dados
 
 Classe|Descrição
 ---| ---
-
-
+Linhas Aéreas|
+Ocupação|
+Foguete|
+Assento|
+Passagem|
+Reserva|
+Compra|
+Cliente|
 
 
 Diagrama de Classe de Domínio
