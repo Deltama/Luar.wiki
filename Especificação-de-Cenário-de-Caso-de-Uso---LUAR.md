@@ -18,5 +18,5 @@ Ricardo Zampolo:
 
 Gabriel Montes:
 
-* [Entrega Código ou Número da Reserva]
-* [Recebe Confirmação]
+* [Entrega Código ou Número da Reserva](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Recebe-Confirma%C3%A7%C3%A3o)
+* [Recebe Confirmação](https://github.com/Deltama/Luar/wiki/Caso-de-Especifica%C3%A7%C3%A3o-Entrega-C%C3%B3digo-ou-N%C3%BAmero-da-Reserva)
