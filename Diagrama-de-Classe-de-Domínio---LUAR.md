@@ -31,4 +31,4 @@ Diagrama de Classe de Domínio
 ------
 
 
-![Classe UML](https://user-images.githubusercontent.com/84397527/203899090-73e218d9-53b3-489f-bc03-a2f93bf929b2.png)
+![Classe UML](https://user-images.githubusercontent.com/84397527/204397046-42de50e6-1977-47b8-a2a8-1671110421f4.png)
