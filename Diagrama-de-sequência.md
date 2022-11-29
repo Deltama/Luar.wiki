@@ -11,24 +11,25 @@ Alunos Participantes :
 
       ---> Ricardo Bertolucci
 
-Diagrama de Sequência para o Caso de Uso - Pesquisa
------
+      ---> Gabriel Montes
 
-Feito por: 
+Separação dos Diagramas de Sequência
+--------
 
-           Matheus Oliveira Bitencourt dos Santos (TIA:32170157)
+      ---> Pesquisa (Mateus Bittencourt)
 
-![image](https://user-images.githubusercontent.com/84397527/204387885-020e67a0-85ca-46de-a46b-6348bf70a09d.png)
+      ---> Confirmação Compra (Gabriel Montes)
 
+     ----> Entrega Compra (João Pedro Gama e Ricardo Zampolo)
 
-Diagrama de Sequência para o Caso de Uso - Entrega Compra
-----
-
-Feito por: 
-
-           João Pedro de Souza Cardoso Gama (TIA:32155247)
-
-           Ricardo Zampolo Bertolucci Cruz (TIA:32133405)
+Links 
+------
 
 
-![123](https://user-images.githubusercontent.com/84397527/204409387-e9c04877-274d-491b-8d63-bea89483fe4b.png)
+* [Pesquisa](https://github.com/Deltama/Luar/wiki/Diagrama-de-Sequ%C3%AAncia---Pesquisa)
+* [Confirmação Compra](https://github.com/Deltama/Luar/wiki/Diagrama-de-Sequ%C3%AAncia---Confirma%C3%A7%C3%A3o-Compra)
+* [Efetua Compra](https://github.com/Deltama/Luar/wiki/Diagrama-de-Sequ%C3%AAncia---Entrega-Compra)
+
+
+
+
